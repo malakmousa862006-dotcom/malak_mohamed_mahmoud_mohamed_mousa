@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: white;
+}
+
+header, footer {
+    background-color: rgb(48,2,2);
+    color: wheat;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: rgb(48,2,2);
+    text-align: center;
+    padding: 10px;
+}
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+nav a {
+    color: wheat;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+
+main {
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th {
+    background-color: rgb(48,2,2);
+    color: wheat;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
